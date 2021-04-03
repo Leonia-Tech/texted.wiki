@@ -16,7 +16,7 @@ At the top we find a yellow sign welcoming us, informing us which version of the
 The green color indicates that we have permission to write to and read from the file.
 From here we can enter commands to start writing and editing our file.
 
-Typing the command `i` will enter insert mode, a mode that allows us to enter text until we press the ESC key. To exit you must press enter after typing the ESC key. What we have written is saved in memory until we perform a write operation.
+Typing the command `i` will enter insert mode, a mode that allows us to enter text until we press the ESC key. To exit you must press enter after typing the ESC key. What we have written is just saved in memory until we perform a write operation.
 Note that if the file was not empty, what we have written will be concatenated with what was already written, without the program inserting spaces or newlines.
 
 ![Insert mode](https://i.ibb.co/HF01d0W/image.png)
