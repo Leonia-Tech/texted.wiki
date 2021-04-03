@@ -6,7 +6,7 @@ $ texted
 ```
 If you do not specify a file name to open, `a.txt` will be assumed by default. To open a file, type its name after the command `texted`.
 
-Once in the editor you will be presented with a similar screen:\
+Once in the editor you will be presented with a similar screen:
 
 ![TextEd](https://i.ibb.co/PjwgnsK/image.png)
 
