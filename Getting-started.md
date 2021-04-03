@@ -72,5 +72,14 @@ To save the file, simply use the `w` command. We can then exit by typing `q`. If
 
 ![Save and exit](https://i.ibb.co/YQBw0Sh/image.png)
 
-
 When we save, the program tells us how many bytes have been written to the file.
+
+## Calling the bash
+
+Texted allows us to execute a command from bash. To do this, just use `!` followed by the command you want to use. Let's try removing the file from texted using the `rm` command.
+
+![Bash](https://i.ibb.co/YWqf823/image.png)
+
+As you can see, the program is able to recognize that the file has been deleted and warn us. But don't worry, texted will load the whole file into memory, so if you want to recover all the lost data, you can save the file with the `w` command, and it will reappear as if it had never been deleted. This will not be possible once you close texted.
+
+![Rescuing the file](https://i.ibb.co/7zPVzw7/image.png)
