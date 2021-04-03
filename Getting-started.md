@@ -23,7 +23,7 @@ Note that if the file was not empty, what we have written will be concatenated w
 
 ## Print commands
 
-Once the text has been entered we can display it with the `p` command and its variants. To learn more about the print command, type `h`, which will output a list of useful commands we can use, followed by a brief description and grouped by affinity.
+Once the text has been entered we can display it with the `p` command and its variants. To learn more about the print command, type `h`, which will output a list of useful commands we can use grouped by affinity, followed by a brief description.
 
 ![Print command](https://i.ibb.co/L1Khm27/image.png)
 
