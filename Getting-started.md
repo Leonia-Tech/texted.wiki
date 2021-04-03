@@ -29,7 +29,7 @@ Once the text has been entered we can display it with the `p` command and its va
 
 ## Line editing commands
 
-Suppose the second line doesn't satisfy us: now we want to change `Here is the second line` to `Here we go with the second line`. Nothing could be simpler. The `s` command replaces one expression with another. We can use it by writing:
+Suppose the second line doesn't satisfy us: now we want to change `Here is the second line` to `Here here we go with the second line`. Nothing could be simpler. The `s` command replaces one expression with another. We can use it by writing:
 ```
 > s/expression to replace/new expression/
 ```
